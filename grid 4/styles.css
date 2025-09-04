@@ -1,0 +1,17 @@
+body{
+    display: grid;
+    margin: 0;
+    height: 100vh;
+}
+
+.container { 
+  display: grid;
+  grid-template-rows: 2fr 1fr 1fr 1fr;
+  gap: 2px;
+
+}
+.item{
+    background-color: blueviolet;
+   
+
+}
